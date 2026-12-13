@@ -1,0 +1,47 @@
+GUÍA PARA PUBLICAR "REGISTRO GESTOR DT" (GRATIS, EN GITHUB PAGES)
+==================================================================
+Tiempo estimado: 15 minutos, desde un computador.
+
+ARCHIVOS DE ESTA CARPETA (súbalos todos, sin carpetas intermedias; si ya subió la versión anterior,
+  suba estos y GitHub reemplazará los de igual nombre):
+  index.html, manifest.webmanifest, sw.js,
+  icon-192.png, icon-512.png, icon-512-maskable.png, logo-header.png
+
+PASO 1. CREAR CUENTA
+  - Entre a https://github.com y elija "Sign up". Es gratis.
+  - Confirme su correo electrónico.
+
+PASO 2. CREAR EL REPOSITORIO
+  - Arriba a la derecha: "+" > "New repository".
+  - Nombre: registro-dt   (todo en minúsculas)
+  - Marque "Public" (GitHub Pages gratis lo requiere).
+  - Marque "Add a README file". Luego "Create repository".
+
+PASO 3. SUBIR LOS ARCHIVOS
+  - Dentro del repositorio: "Add file" > "Upload files".
+  - Arrastre los 6 archivos de esta carpeta (no la carpeta, sus archivos).
+  - Abajo, "Commit changes".
+
+PASO 4. ACTIVAR GITHUB PAGES
+  - Pestaña "Settings" > en el menú izquierdo "Pages".
+  - En "Build and deployment", Source: "Deploy from a branch".
+  - Branch: "main" y carpeta "/ (root)". Luego "Save".
+  - Espere 1 a 2 minutos y recargue la página de Pages.
+  - Aparecerá el enlace:  https://SU-USUARIO.github.io/registro-dt/
+
+PASO 5. INSTALAR EN EL TELÉFONO
+  - En el teléfono abra ese enlace en Chrome.
+  - Menú ⋮ > "Instalar aplicación" (o "Agregar a la pantalla principal").
+  - Abra la aplicación una vez con internet para que quede lista sin conexión.
+
+PARA ACTUALIZAR EN EL FUTURO
+  - En el repositorio: "Add file" > "Upload files" con el archivo nuevo
+    (mismo nombre) y "Commit changes". Al abrir la aplicación con internet
+    se actualiza sola (puede requerir abrirla dos veces).
+
+PRIVACIDAD (IMPORTANTE)
+  - El repositorio es público: contiene solo el programa, nunca sus datos.
+  - Los registros que usted ingrese se guardan únicamente en su teléfono.
+  - No suba al repositorio planillas ni respaldos con nombres o RUT.
+  - Use "Respaldo y restauración" (en Resumen) con frecuencia: si borra los
+    datos de Chrome o desinstala la aplicación, los registros se pierden.
