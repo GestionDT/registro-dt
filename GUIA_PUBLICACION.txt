@@ -5,7 +5,8 @@ Tiempo estimado: 15 minutos, desde un computador.
 ARCHIVOS DE ESTA CARPETA (súbalos todos, sin carpetas intermedias; si ya subió la versión anterior,
   suba estos y GitHub reemplazará los de igual nombre):
   index.html, manifest.webmanifest, sw.js,
-  icon-192.png, icon-512.png, icon-512-maskable.png, logo-header.png
+  icon-192.png, icon-512.png, icon-512-maskable.png, logo-header.png,
+  xlsx.mini.min.js (lector de Excel) y LICENSE-SheetJS.txt
 
 PASO 1. CREAR CUENTA
   - Entre a https://github.com y elija "Sign up". Es gratis.
@@ -45,3 +46,11 @@ PRIVACIDAD (IMPORTANTE)
   - No suba al repositorio planillas ni respaldos con nombres o RUT.
   - Use "Respaldo y restauración" (en Resumen) con frecuencia: si borra los
     datos de Chrome o desinstala la aplicación, los registros se pierden.
+
+USO DIARIO (APLICACIÓN DE CONSULTA)
+  - El Excel es la fuente principal; la aplicación solo lo lee, no lo modifica.
+  - Reciba el Excel por WhatsApp. Opción 1: abra el archivo en WhatsApp, toque
+    Compartir y elija "Registro DT". Opción 2: abra la aplicación, toque
+    "Cargar Excel" y busque el archivo en Descargas o en la carpeta de WhatsApp.
+  - Para avisos en el teléfono: en Resumen, "Crear recordatorios para el
+    calendario", abra el archivo .ics y agréguelo al Calendario.
